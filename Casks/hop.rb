@@ -6,25 +6,25 @@ cask "hop" do
     end
   end
 
-  version "2.7.0"
+  version "2.8.0"
 
   on_macos do
     on_arm do
-      sha256 "58ab28dcaa0c181d98259efe18fca117abad6902518f93d03083788272cc3ac1"
+      sha256 "74e5ca0855810ea4eee23dcdfbe8b056554d34bc32e4049a304fa1e69cd5bbfa"
       url "https://github.com/philippe-desplats/hop/releases/download/v#{version}/hop_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "cc98dd02405adf06814566285f3ae8d745ed2afc95f34e7a7f930fb9c5d29536"
+      sha256 "f917c755b0fe75fd9151fcc13b11b2097c16511cd61dcfa4cbc2385b22342c01"
       url "https://github.com/philippe-desplats/hop/releases/download/v#{version}/hop_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "103e2b8c3bb57ecca07d5d587d910c1e905ed191e6b02c3a1068f995bfdb27e9"
+      sha256 "0d8edc3025a40ca3c8447819b9058ff62141eebd23c9368b66e3d6c4b82e8401"
       url "https://github.com/philippe-desplats/hop/releases/download/v#{version}/hop_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1983a55c8224ff3b607d2cf774f772d36bc52036bca56d4aa72b02f49226fb72"
+      sha256 "7a93673fe13909b25577403d4a6e4a33c92d84e4eace4e306367bbe9dcf524e8"
       url "https://github.com/philippe-desplats/hop/releases/download/v#{version}/hop_#{version}_linux_amd64.tar.gz"
     end
   end
