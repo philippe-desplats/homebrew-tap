@@ -6,25 +6,25 @@ cask "hop" do
     end
   end
 
-  version "2.6.1"
+  version "2.7.0"
 
   on_macos do
     on_arm do
-      sha256 "873b5f055054aaf94124c67b89ca0591c5f68254b4133e8f3877f41178f48019"
+      sha256 "58ab28dcaa0c181d98259efe18fca117abad6902518f93d03083788272cc3ac1"
       url "https://github.com/philippe-desplats/hop/releases/download/v#{version}/hop_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "cec079661fa6e3eb21eb1def0331e2ad310d54e8d33a4a98c4ef2eb0557668cd"
+      sha256 "cc98dd02405adf06814566285f3ae8d745ed2afc95f34e7a7f930fb9c5d29536"
       url "https://github.com/philippe-desplats/hop/releases/download/v#{version}/hop_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "0f7559431576be186c9ead53a5b08ac5ded3b7fe45db2cf00fc0f2da30b40dab"
+      sha256 "103e2b8c3bb57ecca07d5d587d910c1e905ed191e6b02c3a1068f995bfdb27e9"
       url "https://github.com/philippe-desplats/hop/releases/download/v#{version}/hop_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "10464ebe7ce949944c2bbc662e160425c87bdc9b7c65cc1d0fa4d8b91cae0eb6"
+      sha256 "1983a55c8224ff3b607d2cf774f772d36bc52036bca56d4aa72b02f49226fb72"
       url "https://github.com/philippe-desplats/hop/releases/download/v#{version}/hop_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -39,9 +39,9 @@ cask "hop" do
 
   binary "hop"
 
-  # No zap stanza required
+  zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     To finish setting up hop, run the guided first-run setup:
       hop setup
     It detects your project folders, editor and AI assistant, then prints the
